@@ -1,157 +1,164 @@
 {
-  "generated_at": "2026-11-16T07:55:48.431536+00:00",
+  "generated_at": "2026-11-23T08:57:36.521913+00:00",
   "candidates": [
     {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4207",
-      "title": "[Bounty] [Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked ",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/XHToken/Spark-X2.6/issues/32",
+      "title": "HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛",
+      "repository": "XHToken/Spark-X2.6",
       "reward_usd": null,
       "reward_source": null,
-      "score": -24,
+      "score": -5,
       "decision": "reject",
       "reasons": [
         "没有可信付款机器人确认金额",
+        "仓库有一定社区基础",
+        "事项近期活跃",
+        "验收条件较明确"
+      ],
+      "comments": 8,
+      "repo_stars": 932,
+      "repo_archived": false,
+      "updated_at": "2026-11-22T19:29:52Z"
+    },
+    {
+      "url": "https://github.com/IES-BoilerRoom/pcie-tlp-credit-flow-gate/issues/2",
+      "title": "($350) perf/fix: Align Posted/Non-Posted header credit wrap mask under 256B FLIT packing (pcie-tlp-credit-flow-gate)",
+      "repository": "IES-BoilerRoom/pcie-tlp-credit-flow-gate",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -36,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
         "事项近期活跃",
         "当前竞争较低",
         "验收条件不够明确"
       ],
-      "comments": 4,
-      "repo_stars": 13,
+      "comments": 1,
+      "repo_stars": 0,
       "repo_archived": false,
-      "updated_at": "2026-11-16T03:32:59Z"
+      "updated_at": "2026-11-23T05:47:28Z"
     },
     {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4206",
-      "title": "[Bounty] [Escrowed $600 USDC] 20-Vector Conformance Suite: PagedAttention KV-Cache Block ",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/IES-BoilerRoom/pcie-tlp-credit-flow-gate/issues/1",
+      "title": "[225 USDC] Resolve TLP frame ceiling boundary and infinite-wrap credit bitvector identity (reassemble_tlp_flit_frames)",
+      "repository": "IES-BoilerRoom/pcie-tlp-credit-flow-gate",
       "reward_usd": null,
       "reward_source": null,
-      "score": -24,
+      "score": -36,
       "decision": "reject",
       "reasons": [
         "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件不够明确"
+      ],
+      "comments": 1,
+      "repo_stars": 0,
+      "repo_archived": false,
+      "updated_at": "2026-11-23T05:47:23Z"
+    },
+    {
+      "url": "https://github.com/IES-BoilerRoom/vllm-paged-kv-verifier/issues/2",
+      "title": "[$300] fix(kv_cache): Align prefix-cache copy-on-write watermark across TP=8 shard moduli (vllm-paged-kv-verifier)",
+      "repository": "IES-BoilerRoom/vllm-paged-kv-verifier",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -36,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件不够明确"
+      ],
+      "comments": 1,
+      "repo_stars": 0,
+      "repo_archived": false,
+      "updated_at": "2026-11-23T05:32:17Z"
+    },
+    {
+      "url": "https://github.com/IES-BoilerRoom/vllm-paged-kv-verifier/issues/1",
+      "title": "ci/kv_cache: Fix KV frame chunk ceiling and reconcile multi-head block stride congruences - Reward $75 USDC",
+      "repository": "IES-BoilerRoom/vllm-paged-kv-verifier",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -36,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件不够明确"
+      ],
+      "comments": 1,
+      "repo_stars": 0,
+      "repo_archived": false,
+      "updated_at": "2026-11-23T05:32:11Z"
+    },
+    {
+      "url": "https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/2",
+      "title": "[$75] fix(routing): Eliminate persistent route-reflector MED cycle across confederation peers (bgp-med-oscillation-verifier)",
+      "repository": "IES-BoilerRoom/bgp-med-oscillation-verifier",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -36,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
         "事项近期活跃",
         "当前竞争较低",
         "验收条件不够明确"
       ],
       "comments": 3,
-      "repo_stars": 13,
+      "repo_stars": 0,
       "repo_archived": false,
-      "updated_at": "2026-11-16T03:32:08Z"
+      "updated_at": "2026-11-23T05:14:47Z"
     },
     {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4205",
-      "title": "[Bounty] [Escrowed $450 USDC] 20-Vector Conformance Suite: Streaming MCP SSE Chunk Bounda",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1",
+      "title": "[175 USDC] Fix BGP attribute chunk boundary and resolve 4-AS preference matrix trace invariant (normalize_bgp_update_frames)",
+      "repository": "IES-BoilerRoom/bgp-med-oscillation-verifier",
       "reward_usd": null,
       "reward_source": null,
-      "score": -24,
+      "score": -36,
       "decision": "reject",
       "reasons": [
         "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 3,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-16T03:31:15Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4274",
-      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
         "事项近期活跃",
         "当前竞争较低",
         "验收条件不够明确"
       ],
       "comments": 2,
-      "repo_stars": 13,
+      "repo_stars": 0,
       "repo_archived": false,
-      "updated_at": "2026-11-16T02:35:21Z"
+      "updated_at": "2026-11-23T05:14:46Z"
     },
     {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4339",
-      "title": "[Bounty] [Escrowed $600 USDC] Prevent aliasing mutable ref-cell bitmask collision across ",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2",
+      "title": "bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC]",
+      "repository": "IES-BoilerRoom/grpc-http2-hpack-framing",
       "reward_usd": null,
       "reward_source": null,
-      "score": -24,
+      "score": -36,
       "decision": "reject",
       "reasons": [
         "没有可信付款机器人确认金额",
+        "仓库社区信号很弱",
         "事项近期活跃",
         "当前竞争较低",
         "验收条件不够明确"
       ],
-      "comments": 2,
-      "repo_stars": 13,
+      "comments": 0,
+      "repo_stars": 0,
       "repo_archived": false,
-      "updated_at": "2026-11-16T02:34:23Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4341",
-      "title": "[Bounty] [Escrowed $450 USDC] Fix CPI frame ceiling boundary and satisfy 64-bit account b",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 2,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-16T02:21:45Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4340",
-      "title": "[Bounty] [Escrowed $450 USDC] Resolve TLP frame ceiling boundary and infinite-wrap credit",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 2,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-16T02:20:54Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4338",
-      "title": "[Bounty] [Escrowed $600 USDC] Align Posted/Non-Posted header credit wrap mask under 256B ",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 2,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-16T02:20:04Z"
+      "updated_at": "2026-11-23T05:14:45Z"
     }
   ]
 }
