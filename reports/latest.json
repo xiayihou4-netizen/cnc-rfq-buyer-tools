@@ -1,6 +1,141 @@
 {
-  "generated_at": "2026-12-07T09:45:06.290329+00:00",
+  "generated_at": "2026-12-14T15:34:15.869737+00:00",
   "candidates": [
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "title": "[Bounty] `assistant installed python` — answer 2 linked question(s)",
+      "repository": "Ikalus1988/MisakaNet",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": 3,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库有一定社区基础",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件较明确"
+      ],
+      "comments": 2,
+      "repo_stars": 569,
+      "repo_archived": false,
+      "updated_at": "2026-12-12T22:53:35Z"
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6540",
+      "title": "[Bounty] `assistant home` — answer 3 linked question(s)",
+      "repository": "Ikalus1988/MisakaNet",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": 3,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库有一定社区基础",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件较明确"
+      ],
+      "comments": 5,
+      "repo_stars": 569,
+      "repo_archived": false,
+      "updated_at": "2026-12-09T18:28:23Z"
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6544",
+      "title": "[Bounty] `check openssh pinned` — answer 2 linked question(s)",
+      "repository": "Ikalus1988/MisakaNet",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -5,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库有一定社区基础",
+        "事项近期活跃",
+        "验收条件较明确"
+      ],
+      "comments": 6,
+      "repo_stars": 569,
+      "repo_archived": false,
+      "updated_at": "2026-12-09T18:31:17Z"
+    },
+    {
+      "url": "https://github.com/Mantitup-Org/vista/issues/61",
+      "title": "Bounty: hunt bugs across the entire Vista framework",
+      "repository": "Mantitup-Org/vista",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -20,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "仓库有一定社区基础",
+        "事项近期活跃",
+        "验收条件不够明确"
+      ],
+      "comments": 23,
+      "repo_stars": 2279,
+      "repo_archived": false,
+      "updated_at": "2026-12-12T16:08:33Z"
+    },
+    {
+      "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/416",
+      "title": "[opt-out check] FastPeopleSearch: test the removal flow end to end",
+      "repository": "lizTheDeveloper/privacy-the-game",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -24,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件不够明确"
+      ],
+      "comments": 3,
+      "repo_stars": 25,
+      "repo_archived": false,
+      "updated_at": "2026-12-14T09:59:03Z"
+    },
+    {
+      "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/415",
+      "title": "[opt-out check] TruePeopleSearch: test the removal flow end to end",
+      "repository": "lizTheDeveloper/privacy-the-game",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -24,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件不够明确"
+      ],
+      "comments": 3,
+      "repo_stars": 25,
+      "repo_archived": false,
+      "updated_at": "2026-12-13T11:45:10Z"
+    },
+    {
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "reward_usd": null,
+      "reward_source": null,
+      "score": -24,
+      "decision": "reject",
+      "reasons": [
+        "没有可信付款机器人确认金额",
+        "事项近期活跃",
+        "当前竞争较低",
+        "验收条件不够明确"
+      ],
+      "comments": 2,
+      "repo_stars": 13,
+      "repo_archived": false,
+      "updated_at": "2026-12-11T17:39:53Z"
+    },
     {
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
       "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
@@ -19,139 +154,6 @@
       "repo_stars": 13,
       "repo_archived": false,
       "updated_at": "2026-12-06T19:40:05Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
-      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 3,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-12-06T19:40:04Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
-      "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 3,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-29T17:25:13Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4244",
-      "title": "[Bounty] [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 5,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-29T13:38:29Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
-      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof ",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 5,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-29T06:33:06Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
-      "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 4,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-29T06:27:59Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382",
-      "title": "[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across exception",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 4,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-29T06:23:03Z"
-    },
-    {
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
-      "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "reward_usd": null,
-      "reward_source": null,
-      "score": -24,
-      "decision": "reject",
-      "reasons": [
-        "没有可信付款机器人确认金额",
-        "事项近期活跃",
-        "当前竞争较低",
-        "验收条件不够明确"
-      ],
-      "comments": 3,
-      "repo_stars": 13,
-      "repo_archived": false,
-      "updated_at": "2026-11-29T06:02:22Z"
     }
   ]
 }
